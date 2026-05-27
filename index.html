@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocteles YUJAN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <header>
+        <h1 class="logo">Cocteles <span>Yujan</span></h1>
+        <p class="subtitle">Descubre el arte de la coctelería internacional</p>
+    </header>
+
+    <main class="container">
+        <div class="controls">
+
+
+            <!-- buscador por nombre -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Busca un cóctel (ej: Margarita)...">
+                <button id="btnSearch">Buscar</button>
+            </div>
+
+
+
+            <div class="filter-group">
+                <!-- filtro por alcohol -->
+                <select id="filterAlcohol">
+                    <option value="">Todos los Tipos</option>
+                    <option value="Alcoholic">Con Alcohol</option>
+                    <option value="Non_Alcoholic">Sin Alcohol</option>
+                </select>
+
+
+                <!-- botón para coctel aleatorio -->
+                <button id="btnRandom" class="btn-secondary">✨ Sorpréndeme</button>
+            </div>
+        </div>
+
+        <div id="loader" class="loader">Preparando la cristalería...</div>
+
+        <section id="results" class="results-grid">
+          
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
